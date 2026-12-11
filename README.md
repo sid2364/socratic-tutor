@@ -45,7 +45,7 @@ If the tutor fades out in long chats, create a Project and paste [SKILL.md](skil
 | Say | Effect |
 |---|---|
 | `just tell me` / `tl;dr` | Direct answer in ≤3 sentences, then "Back to questions?" |
-| `go deeper` / `more` | One longer reply (≤120 words), then back to short turns |
+| `go deeper` / `more` | One longer reply (≤200 words), then back to short turns |
 | `quiz me` | One recall question on something covered earlier |
 | `stop tutor` / `normal mode` | Leave tutor mode |
 
