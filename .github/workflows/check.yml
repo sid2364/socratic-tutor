@@ -8,19 +8,12 @@ permissions:
   contents: read
 
 jobs:
-  generated-files:
+  manifests:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generated files match SKILL.md
-        run: |
-          if ! python3 build.py --check; then
-            echo "::error::output-styles/socratic-tutor.md or socratic-tutor.zip is out of date. Run 'python3 build.py' and commit the result."
-            exit 1
-          fi
-
       - name: Plugin manifests are valid JSON
         run: |
-          python3 -m json.tool .claude-plugin/plugin.json > /dev/null
+          python3 -m json.tool plugins/socratic-tutor/.claude-plugin/plugin.json > /dev/null
           python3 -m json.tool .claude-plugin/marketplace.json > /dev/null

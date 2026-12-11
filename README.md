@@ -38,7 +38,7 @@ Tip: turn off prompt suggestions in `/config`. Otherwise Claude Code may pre-fil
 3. Upload the ZIP via **Plugins → Add → Upload plugin** (older layout: Customize → Skills → + → Upload a skill).
 4. Start a chat with `/socratic-tutor` or "teach me …".
 
-If the tutor fades out in long chats, create a Project and paste [SKILL.md](skills/socratic-tutor/SKILL.md) (everything below the `---` header) into its instructions. Project instructions apply to every message.
+If the tutor fades out in long chats, create a Project and paste [SKILL.md](plugins/socratic-tutor/skills/socratic-tutor/SKILL.md) (everything below the `---` header) into its instructions. Project instructions apply to every message.
 
 ## Using it
 
@@ -51,13 +51,12 @@ If the tutor fades out in long chats, create a Project and paste [SKILL.md](skil
 
 ## Development
 
-The tutor lives in one file, [skills/socratic-tutor/SKILL.md](skills/socratic-tutor/SKILL.md). After editing it, run:
+The plugin lives in [plugins/socratic-tutor/](plugins/socratic-tutor/), the folder submitted to the plugin directory. The tutor itself is one file, [SKILL.md](plugins/socratic-tutor/skills/socratic-tutor/SKILL.md). After editing it, update the two copies by hand:
 
-```sh
-python3 build.py    # regenerates output-styles/socratic-tutor.md and socratic-tutor.zip
-```
+- [output-styles/socratic-tutor.md](plugins/socratic-tutor/output-styles/socratic-tutor.md): the same body under its own frontmatter.
+- `socratic-tutor.zip`: a `socratic-tutor/` folder holding `SKILL.md`.
 
-Commit the generated files too. `python3 build.py --check` fails if they're stale. To try your changes without installing, run `claude --plugin-dir .` from the repo.
+To try your changes without installing, run `claude --plugin-dir plugins/socratic-tutor` from the repo.
 
 ## Caveats
 

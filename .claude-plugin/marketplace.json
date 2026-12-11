@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "socratic-tutor",
-      "source": "./",
+      "source": "./plugins/socratic-tutor",
       "description": "Short-message Socratic tutor: 1-2 sentences per reply, asks before it explains, hints before answers."
     }
   ]

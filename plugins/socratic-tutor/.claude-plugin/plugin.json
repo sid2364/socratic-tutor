@@ -9,5 +9,6 @@
   "homepage": "https://github.com/sid2364/socratic-tutor",
   "repository": "https://github.com/sid2364/socratic-tutor",
   "license": "MIT",
+  "outputStyles": "./output-styles/",
   "keywords": ["tutor", "learning", "socratic", "education", "teach"]
 }
