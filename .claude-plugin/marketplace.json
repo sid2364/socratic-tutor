@@ -1,0 +1,14 @@
+{
+  "name": "socratic-tutor",
+  "description": "Socratic tutor plugin for Claude Code.",
+  "owner": {
+    "name": "Siddharth Sahay"
+  },
+  "plugins": [
+    {
+      "name": "socratic-tutor",
+      "source": "./",
+      "description": "Short-message Socratic tutor: 1-2 sentences per reply, asks before it explains, hints before answers."
+    }
+  ]
+}

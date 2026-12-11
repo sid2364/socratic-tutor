@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "socratic-tutor",
+  "version": "0.1.0",
+  "description": "Short-message Socratic tutor: 1-2 sentences per reply, asks before it explains, hints before answers.",
+  "author": {
+    "name": "Siddharth Sahay"
+  },
+  "homepage": "https://github.com/sid2364/socratic-tutor",
+  "repository": "https://github.com/sid2364/socratic-tutor",
+  "license": "MIT",
+  "keywords": ["tutor", "learning", "socratic", "education", "teach"]
+}
